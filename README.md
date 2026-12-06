@@ -1,20 +1,27 @@
 # 13e7 plugins
 
-The Claude Code marketplace for plugins by 13e7. Each plugin lives in its own repository; this one only lists where to find them.
+Plugins by 13e7 for Claude Code and Codex. Each one lives in its own repository; this one only says where to find them.
+
+| Plugin | | Claude Code | Codex |
+| --- | --- | :---: | :---: |
+| [gitto](https://github.com/eastriverlee/gitto) | Copy-on-write clones of a working directory | ✓ | ✓ |
+| [monkeys](https://github.com/eastriverlee/monkeys) | Secrets from your vault, one command at a time | ✓ | ✓ |
+| [quickpaction](https://github.com/eastriverlee/quickpaction) | Compaction that keeps the conversation | ✓ | |
+
+## Claude Code
 
 ```sh
 claude plugin marketplace add onethreeeseven/plugins
 claude plugin install gitto@13e7
-claude plugin install monkeys@13e7
-claude plugin install quickpaction@13e7
 ```
 
-| Plugin | Repository | |
-| --- | --- | --- |
-| gitto | [eastriverlee/gitto](https://github.com/eastriverlee/gitto) | Copy-on-write clones of a working directory |
-| monkeys | [eastriverlee/monkeys](https://github.com/eastriverlee/monkeys) | Secrets from your vault, one command at a time |
-| quickpaction | [eastriverlee/quickpaction](https://github.com/eastriverlee/quickpaction) | Compaction that keeps the conversation |
+## Codex
 
-## Releasing a plugin update
+```sh
+codex plugin marketplace add onethreeeseven/plugins
+codex plugin add gitto@13e7
+```
 
-Push to the plugin's own repository. `claude plugin update` picks up its latest commit.
+## Releasing
+
+Push to the plugin's repository. `claude plugin update <name>@13e7` and `codex plugin marketplace upgrade 13e7` pick up its latest commit.
