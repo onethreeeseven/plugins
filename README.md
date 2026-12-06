@@ -1,6 +1,6 @@
 # 13e7 plugins
 
-The Claude Code marketplace for plugins by 13e7. Each plugin lives in its own repository and is included here as a git submodule.
+The Claude Code marketplace for plugins by 13e7. Each plugin lives in its own repository; this one only lists where to find them.
 
 ```sh
 claude plugin marketplace add onethreeeseven/plugins
@@ -17,10 +17,4 @@ claude plugin install quickpaction@13e7
 
 ## Releasing a plugin update
 
-A plugin reaches users when this repository records its new commit:
-
-```sh
-git submodule update --remote quickpaction
-git commit -am "chore: update quickpaction"
-git push
-```
+Push to the plugin's own repository. `claude plugin update` picks up its latest commit.

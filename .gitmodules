@@ -1,9 +1,0 @@
-[submodule "gitto"]
-	path = gitto
-	url = https://github.com/eastriverlee/gitto.git
-[submodule "monkeys"]
-	path = monkeys
-	url = https://github.com/eastriverlee/monkeys.git
-[submodule "quickpaction"]
-	path = quickpaction
-	url = https://github.com/eastriverlee/quickpaction.git

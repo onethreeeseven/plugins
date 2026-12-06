@@ -8,19 +8,30 @@
   "plugins": [
     {
       "name": "gitto",
-      "source": "./gitto/plugins/gitto",
+      "source": {
+        "source": "git-subdir",
+        "url": "eastriverlee/gitto",
+        "path": "plugins/gitto"
+      },
       "description": "Clone a working directory, not a repository: copy-on-write clones that carry submodules, dependencies and build output, with every reference to the original repointed.",
       "license": "MIT"
     },
     {
       "name": "monkeys",
-      "source": "./monkeys/plugins/monkeys",
+      "source": {
+        "source": "git-subdir",
+        "url": "eastriverlee/monkeys",
+        "path": "plugins/monkeys"
+      },
       "description": ".env you can hand to an LLM, or git add: secrets in your vault, keys in your repo, used one command at a time, never printed.",
       "license": "MIT"
     },
     {
       "name": "quickpaction",
-      "source": "./quickpaction",
+      "source": {
+        "source": "github",
+        "repo": "eastriverlee/quickpaction"
+      },
       "description": "Compaction that keeps the conversation: oldest turns are stubbed, stripped, then folded, stopping as soon as it fits.",
       "license": "MIT"
     }
