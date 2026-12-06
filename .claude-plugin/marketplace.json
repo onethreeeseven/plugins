@@ -1,0 +1,28 @@
+{
+  "name": "13e7",
+  "owner": {
+    "name": "13e7",
+    "url": "https://github.com/onethreeeseven"
+  },
+  "description": "Claude Code plugins by 13e7.",
+  "plugins": [
+    {
+      "name": "gitto",
+      "source": "./gitto/plugins/gitto",
+      "description": "Clone a working directory, not a repository: copy-on-write clones that carry submodules, dependencies and build output, with every reference to the original repointed.",
+      "license": "MIT"
+    },
+    {
+      "name": "monkeys",
+      "source": "./monkeys/plugins/monkeys",
+      "description": ".env you can hand to an LLM, or git add: secrets in your vault, keys in your repo, used one command at a time, never printed.",
+      "license": "MIT"
+    },
+    {
+      "name": "quickpaction",
+      "source": "./quickpaction",
+      "description": "Compaction that keeps the conversation: oldest turns are stubbed, stripped, then folded, stopping as soon as it fits.",
+      "license": "MIT"
+    }
+  ]
+}
