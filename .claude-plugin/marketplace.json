@@ -29,8 +29,9 @@
     {
       "name": "quickpaction",
       "source": {
-        "source": "github",
-        "repo": "eastriverlee/quickpaction"
+        "source": "git-subdir",
+        "url": "https://github.com/eastriverlee/quickpaction.git",
+        "path": "plugins/quickpaction"
       },
       "description": "Compaction that keeps the conversation: oldest turns are stubbed, stripped, then folded, stopping as soon as it fits.",
       "license": "MIT"
